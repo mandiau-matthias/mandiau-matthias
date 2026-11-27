@@ -13,7 +13,7 @@ Most software asks you to trust the summary. These ask you to open it.
 [Run the tests](https://github.com/mandiau-matthias/approval-binding-tests#run-it)
 
 **Argus Harness** — keep metric definitions, units, freshness and missing data visible across BigQuery, Snowflake, Redshift, Athena, Postgres, DuckDB, HTTP, CSV and static sources. One catalog for a code-owned dashboard and Looker Studio.
-[Try the workshop](https://automatron-workflows.github.io/argus-harness/) · [Download v0.2.4](https://github.com/Automatron-workflows/argus-harness/releases/tag/v0.2.4)
+[Try the workshop](https://automatron-workflows.github.io/argus-harness/) · [Download v0.2.5](https://github.com/Automatron-workflows/argus-harness/releases/tag/v0.2.5)
 
 **Matinee** — a real sponsored short film inside an LLM conversation. Watch eight seconds, earn free credits for the selected model, inspect the single use receipt, and see the same film in Claude, ChatGPT and Gemini style shells.
 [Try the film demo](https://automatron-workflows.github.io/matinee/) · [Host previews](https://automatron-workflows.github.io/matinee/hosts.html) · [Source](https://github.com/Automatron-workflows/matinee)
